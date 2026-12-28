@@ -19,11 +19,22 @@
         footer { border-top: 1px solid rgba(255,255,255,.08); }
 
         @media (max-width: 991.98px) {
-            .navbar { background: rgba(10,12,22,.96); backdrop-filter: blur(10px); padding-block: 12px; }
+            .navbar { background: rgba(10,12,22,.98); padding-block: 12px; transition: none; }
             .navbar > .container { padding-inline: 20px; }
-            .navbar-nav { margin-top: 12px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.1); }
-            .navbar-nav .nav-link { padding: 12px 4px; margin: 0; }
+
+            .navbar-collapse.collapsing { transition: height .35s cubic-bezier(.4, 0, .2, 1); }
+
+            .navbar-nav { margin: 0; padding-top: 12px; }
+            .navbar-nav .nav-item { opacity: 0; transform: translateY(-8px); transition: opacity .25s ease, transform .25s ease; }
+            .navbar-collapse.show .nav-item,
+            .navbar-collapse.collapsing .nav-item { opacity: 1; transform: none; }
+            .navbar-nav .nav-item:nth-child(2) { transition-delay: .05s; }
+            .navbar-nav .nav-item:nth-child(3) { transition-delay: .1s; }
+
+            .navbar-nav .nav-link { padding: 12px 4px; margin: 0; border-top: 1px solid rgba(255,255,255,.08); }
             .navbar-nav .nav-link.active { color: #8b5cf6 !important; font-weight: 600; }
+
+            .navbar-toggler:focus { box-shadow: 0 0 0 2px rgba(139,92,246,.5); }
         }
     </style>
 </head>
