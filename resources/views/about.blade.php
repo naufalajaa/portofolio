@@ -4,6 +4,8 @@
 
 @section('content')
 
+@include('partials.responsive')
+
 <style>
     .info-card { border: 1px solid rgba(139,92,246,.25); border-radius: 14px; padding: 16px; height: 100%; transition: .2s; overflow-wrap: anywhere; }
     .info-card:hover { border-color: #8b5cf6; transform: translateY(-3px); }
@@ -52,7 +54,7 @@
                     @endforeach
                 </div>
 
-                <div class="d-flex flex-wrap gap-3">
+                <div class="about-actions d-flex flex-wrap gap-3">
                     <a href="{{ route('contact') }}" class="btn btn-primary px-4">Hubungi Saya</a>
                     <a href="{{ asset('files/CV-Muhammad-Naufal-Malikulmulki.pdf') }}" class="btn btn-cv px-4" download>
                         <i class="bi bi-download me-2"></i>Download CV

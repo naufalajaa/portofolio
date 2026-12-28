@@ -4,6 +4,8 @@
 
 @section('content')
 
+@include('partials.responsive')
+
 <style>
     .popup { border: 0; border-radius: 20px; padding: 36px 28px; width: min(90vw, 400px); margin: auto; text-align: center; background: #fff; color: #1f2937; box-shadow: 0 25px 60px rgba(0,0,0,.35); }
     .popup[open] { animation: muncul .25s ease-out; }
