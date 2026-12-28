@@ -77,7 +77,7 @@
                 <div class="profile-wrapper">
 
                     <img
-                        src="{{ asset('images/profile.jpg') }}"
+                        src="{{ asset('images/profilee.png') }}"
                         alt="Profile"
                         class="profile-image"
                     >

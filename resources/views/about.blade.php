@@ -30,7 +30,7 @@
             <div class="col-lg-5 text-center">
 
                 <img
-                    src="{{ asset('images/profile.jpg') }}"
+                    src="{{ asset('images/profilee.png') }}"
                     class="about-image"
                     alt="Profile"
                 >
