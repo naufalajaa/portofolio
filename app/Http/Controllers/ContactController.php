@@ -29,7 +29,7 @@ class ContactController extends Controller
             'pesan.max' => 'Pesan maksimal 5000 karakter.',
         ]);
 
-        Mail::to('naufalgame666@gmail.com')
+        Mail::to('naufalajaa475@gmail.com')
             ->send(new ContactMail($validated));
 
         return back()->with(
